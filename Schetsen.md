@@ -1,8 +1,6 @@
-### layout schetsen:
-![IMG_4510](https://github.com/KaanKalmi/layout-in-css/assets/144000125/3daf9c91-e332-4111-b413-1d2363fd7f7d)
-![IMG_4511](https://github.com/KaanKalmi/layout-in-css/assets/144000125/96df3966-641d-48f5-953c-65773f40bda9)
-![IMG_4512](https://github.com/KaanKalmi/layout-in-css/assets/144000125/03303ca5-6757-4608-8b58-1dd3c259eff8)
-
-
-Breakdown schets:### 
-![IMG_4513](https://github.com/KaanKalmi/layout-in-css/assets/144000125/abb5bf88-4241-4b7c-9fdd-4b060ac59bd0)
+### layout breakdown schetsen:
+![IMG_4557](https://github.com/KaanKalmi/layout-in-css/assets/144000125/910c33ac-4e83-4269-ac6d-6c147ab2a185)
+![IMG_4558](https://github.com/KaanKalmi/layout-in-css/assets/144000125/6fc477c0-dd4f-4985-b539-e18dd862cb33)
+![IMG_4559](https://github.com/KaanKalmi/layout-in-css/assets/144000125/8f2fc10f-d51b-4256-9d3f-478798390bbc)
+![IMG_4560](https://github.com/KaanKalmi/layout-in-css/assets/144000125/8691e155-ae0b-4333-b830-0855ed2a1371)
+![IMG_4561](https://github.com/KaanKalmi/layout-in-css/assets/144000125/16dcedb6-ecb0-4a1b-a7f2-c8015b9733a0)
